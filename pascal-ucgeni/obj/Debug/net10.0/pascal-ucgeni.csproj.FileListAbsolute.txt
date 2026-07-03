@@ -1,0 +1,14 @@
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/bin/Debug/net10.0/pascal-ucgeni
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/bin/Debug/net10.0/pascal-ucgeni.deps.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/bin/Debug/net10.0/pascal-ucgeni.runtimeconfig.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/bin/Debug/net10.0/pascal-ucgeni.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/bin/Debug/net10.0/pascal-ucgeni.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.AssemblyInfoInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.AssemblyInfo.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.csproj.CoreCompileInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/refint/pascal-ucgeni.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/pascal-ucgeni.genruntimeconfig.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/pascal-ucgeni/obj/Debug/net10.0/ref/pascal-ucgeni.dll

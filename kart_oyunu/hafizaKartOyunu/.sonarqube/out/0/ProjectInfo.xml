@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <ProjectName>hafizaKartOyunu</ProjectName>
+  <ProjectLanguage>C#</ProjectLanguage>
+  <ProjectType>Product</ProjectType>
+  <ProjectGuid>3c193694-49b2-47a1-87c9-5f0d114e9527</ProjectGuid>
+  <FullPath>/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/hafizaKartOyunu.csproj</FullPath>
+  <IsExcluded>false</IsExcluded>
+  <AnalysisResultFiles>
+    <AnalysisResultFile Id="FilesToAnalyze" Location="/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/.sonarqube/conf/0/FilesToAnalyze.txt" />
+  </AnalysisResultFiles>
+  <AnalysisSettings>
+    <Property Name="sonar.cs.roslyn.reportFilePaths">/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/.sonarqube/out/0/Issues.json</Property>
+    <Property Name="sonar.cs.analyzer.projectOutPaths">/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/.sonarqube/out/0</Property>
+    <Property Name="sonar.cs.scanner.telemetry">/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/.sonarqube/out/0/Telemetry.json</Property>
+  </AnalysisSettings>
+  <Configuration>Debug</Configuration>
+  <Platform>AnyCPU</Platform>
+  <TargetFramework>net10.0</TargetFramework>
+</ProjectInfo>

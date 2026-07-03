@@ -1,0 +1,7 @@
+﻿/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Circle.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/InputHelper.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/IShape.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Rectangle.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Square.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Triangle.cs

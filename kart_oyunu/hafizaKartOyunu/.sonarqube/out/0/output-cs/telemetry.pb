@@ -1,0 +1,1 @@
+œRŽ/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/hafizaKartOyunu.csprojòCSharp14

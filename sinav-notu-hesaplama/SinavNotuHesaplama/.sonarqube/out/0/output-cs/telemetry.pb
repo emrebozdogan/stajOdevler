@@ -1,0 +1,1 @@
+¬Rž/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/SinavNotuHesaplama.csprojòCSharp14

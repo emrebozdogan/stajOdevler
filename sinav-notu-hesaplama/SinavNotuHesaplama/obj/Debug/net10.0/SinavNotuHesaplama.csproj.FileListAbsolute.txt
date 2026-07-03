@@ -1,0 +1,14 @@
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama.deps.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama.runtimeconfig.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.AssemblyInfoInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.AssemblyInfo.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.csproj.CoreCompileInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/refint/SinavNotuHesaplama.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/SinavNotuHesaplama.genruntimeconfig.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/Debug/net10.0/ref/SinavNotuHesaplama.dll

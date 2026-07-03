@@ -1,0 +1,3 @@
+﻿/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/InputHelper.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/LetterGrade.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/Program.cs

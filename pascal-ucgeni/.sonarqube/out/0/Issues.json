@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Compiler",
+        "version": "5.6.0.0",
+        "fileVersion": "5.6.0-2.26270.133 (96856fd726ffd058fb3dfef0851dbafc7ef3b011)",
+        "semanticVersion": "5.6.0",
+        "language": "en-TR"
+      },
+      "results": [
+        {
+          "ruleId": "CS0103",
+          "level": "error",
+          "message": "The name 'PascalTriangle' does not exist in the current context",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/pascal-ucgeni/Program.cs",
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 9,
+                  "endLine": 16,
+                  "endColumn": 23
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "rules": {
+        "CS0103": {
+          "id": "CS0103",
+          "defaultLevel": "error",
+          "helpUri": "https://msdn.microsoft.com/query/roslyn.query?appId=roslyn&k=k(CS0103)",
+          "properties": {
+            "category": "Compiler",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Compiler",
+              "Telemetry",
+              "NotConfigurable"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

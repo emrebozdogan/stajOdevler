@@ -1,0 +1,14 @@
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi.deps.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi.runtimeconfig.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.AssemblyInfoInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.AssemblyInfo.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.csproj.CoreCompileInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/refint/basit-hesap-makinesi.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/basit-hesap-makinesi.genruntimeconfig.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/Debug/net10.0/ref/basit-hesap-makinesi.dll

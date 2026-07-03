@@ -1,0 +1,96 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1782993283000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "SinavNotuHesaplama"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/.sonarqube/out/.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.projectKey",
+      "value": "SinavNotuHesaplama:8E59C67E-45A9-4A8C-970E-5DC3E6571F43"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.projectName",
+      "value": "SinavNotuHesaplama"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.projectBaseDir",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.working.directory",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/.sonarqube/out/.sonar/mod0"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.sources",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/InputHelper.cs,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/LetterGrade.cs,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/Program.cs,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/SinavNotuHesaplama.csproj.nuget.dgspec.json,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/obj/project.assets.json,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama.runtimeconfig.json,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/bin/Debug/net10.0/SinavNotuHesaplama.deps.json"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.cs.analyzer.projectOutPaths",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/.sonarqube/out/0"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.cs.roslyn.reportFilePaths",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/.sonarqube/out/0/Issues.json"
+    },
+    {
+      "key": "8E59C67E-45A9-4A8C-970E-5DC3E6571F43.sonar.cs.scanner.telemetry",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/sinav-notu-hesaplama/SinavNotuHesaplama/.sonarqube/out/0/Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

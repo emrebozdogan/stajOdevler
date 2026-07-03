@@ -1,0 +1,14 @@
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/bin/Debug/net10.0/alan-cevre-hesaplayici
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/bin/Debug/net10.0/alan-cevre-hesaplayici.deps.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/bin/Debug/net10.0/alan-cevre-hesaplayici.runtimeconfig.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/bin/Debug/net10.0/alan-cevre-hesaplayici.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/bin/Debug/net10.0/alan-cevre-hesaplayici.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.AssemblyInfoInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.AssemblyInfo.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.csproj.CoreCompileInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/refint/alan-cevre-hesaplayici.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/alan-cevre-hesaplayici.genruntimeconfig.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/obj/Debug/net10.0/ref/alan-cevre-hesaplayici.dll

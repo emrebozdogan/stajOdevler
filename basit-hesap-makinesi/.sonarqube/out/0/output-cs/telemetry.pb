@@ -1,0 +1,1 @@
+õRç/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/basit-hesap-makinesi.csprojÚCSharp14

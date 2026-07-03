@@ -1,0 +1,96 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1783057383000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "BasitHesapMakinesi"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/.sonarqube/out/.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "461A5CBB-8097-49E5-A2FA-84196D4DAA93"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.projectKey",
+      "value": "BasitHesapMakinesi:461A5CBB-8097-49E5-A2FA-84196D4DAA93"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.projectName",
+      "value": "basit-hesap-makinesi"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.projectBaseDir",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.working.directory",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/.sonarqube/out/.sonar/mod0"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.sources",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/InputHelper.cs,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/Operations.cs,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/Program.cs,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/project.assets.json,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/obj/basit-hesap-makinesi.csproj.nuget.dgspec.json,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi.runtimeconfig.json,/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/bin/Debug/net10.0/basit-hesap-makinesi.deps.json"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.cs.analyzer.projectOutPaths",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/.sonarqube/out/0"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.cs.roslyn.reportFilePaths",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/.sonarqube/out/0/Issues.json"
+    },
+    {
+      "key": "461A5CBB-8097-49E5-A2FA-84196D4DAA93.sonar.cs.scanner.telemetry",
+      "value": "/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/basit-hesap-makinesi/.sonarqube/out/0/Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

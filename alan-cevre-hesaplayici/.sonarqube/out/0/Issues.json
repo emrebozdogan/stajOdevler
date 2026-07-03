@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Compiler",
+        "version": "5.6.0.0",
+        "fileVersion": "5.6.0-2.26270.133 (96856fd726ffd058fb3dfef0851dbafc7ef3b011)",
+        "semanticVersion": "5.6.0",
+        "language": "en-TR"
+      },
+      "results": [
+        {
+          "ruleId": "S3776",
+          "level": "warning",
+          "message": "Refactor this top-level file to reduce its Cognitive Complexity from 29 to the 15 allowed.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 1
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 7,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 6
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 11,
+                  "startColumn": 3,
+                  "endLine": 11,
+                  "endColumn": 9
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 21,
+                  "startColumn": 7,
+                  "endLine": 21,
+                  "endColumn": 13
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 27,
+                  "startColumn": 11,
+                  "endLine": 27,
+                  "endColumn": 17
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 32,
+                  "startColumn": 15,
+                  "endLine": 32,
+                  "endColumn": 17
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 44,
+                  "startColumn": 15,
+                  "endLine": 44,
+                  "endColumn": 17
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 57,
+                  "startColumn": 15,
+                  "endLine": 57,
+                  "endColumn": 17
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 7,
+                  "endLine": 82,
+                  "endColumn": 9
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///Users/emrebozdogan/Desktop/Desktop%20-%20Emre%20MacBook%20Air/workspace/notgit/internship_homeworks/alan-cevre-hesaplayici/Program.cs",
+                "region": {
+                  "startLine": 86,
+                  "startColumn": 7,
+                  "endLine": 86,
+                  "endColumn": 11
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": "+1",
+              "1": "+2 (incl 1 for nesting)",
+              "2": "+3 (incl 2 for nesting)",
+              "3": "+4 (incl 3 for nesting)",
+              "4": "+5 (incl 4 for nesting)",
+              "5": "+5 (incl 4 for nesting)",
+              "6": "+5 (incl 4 for nesting)",
+              "7": "+3 (incl 2 for nesting)",
+              "8": "+1"
+            }
+          }
+        }
+      ],
+      "rules": {
+        "S3776": {
+          "id": "S3776",
+          "shortDescription": "Cognitive Complexity of methods should not be too high",
+          "fullDescription": "This rule raises an issue when the code cognitive complexity of a function is above a certain threshold.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Critical Code Smell",
+            "isEnabledByDefault": false,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

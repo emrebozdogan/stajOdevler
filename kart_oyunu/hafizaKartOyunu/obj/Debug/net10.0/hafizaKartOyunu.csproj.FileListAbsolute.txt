@@ -1,0 +1,14 @@
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/bin/Debug/net10.0/hafizaKartOyunu
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/bin/Debug/net10.0/hafizaKartOyunu.deps.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/bin/Debug/net10.0/hafizaKartOyunu.runtimeconfig.json
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/bin/Debug/net10.0/hafizaKartOyunu.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/bin/Debug/net10.0/hafizaKartOyunu.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.AssemblyInfoInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.AssemblyInfo.cs
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.csproj.CoreCompileInputs.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/refint/hafizaKartOyunu.dll
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.pdb
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/hafizaKartOyunu.genruntimeconfig.cache
+/Users/emrebozdogan/Desktop/Desktop - Emre MacBook Air/workspace/notgit/internship_homeworks/kart_oyunu/hafizaKartOyunu/obj/Debug/net10.0/ref/hafizaKartOyunu.dll

@@ -1,0 +1,6 @@
+projectKey=BasitHesapMakinesi
+serverUrl=http://localhost:9000
+serverVersion=26.6.0.123539
+dashboardUrl=http://localhost:9000/dashboard?id=BasitHesapMakinesi
+ceTaskId=3bf282ea-320d-4f67-8a8c-6800deb26cfd
+ceTaskUrl=http://localhost:9000/api/ce/task?id=3bf282ea-320d-4f67-8a8c-6800deb26cfd

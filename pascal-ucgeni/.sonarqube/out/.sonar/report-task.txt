@@ -1,0 +1,6 @@
+projectKey=PascalUcgeni
+serverUrl=http://localhost:9000
+serverVersion=26.6.0.123539
+dashboardUrl=http://localhost:9000/dashboard?id=PascalUcgeni
+ceTaskId=68d7a86b-5ad7-4d47-8f5a-dd9152b9274f
+ceTaskUrl=http://localhost:9000/api/ce/task?id=68d7a86b-5ad7-4d47-8f5a-dd9152b9274f
